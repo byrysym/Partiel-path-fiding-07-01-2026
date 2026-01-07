@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\tboulbes\Documents\AStarExam-main\out\binaries\CMakeFiles\b3e38c4d869ba0302624a85661f37e8a\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D29ACB8B-7AE4-31F7-885E-66C03A63FE36}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
